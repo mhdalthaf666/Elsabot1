@@ -9,6 +9,7 @@ bs4
 git+https://github.com/Joelkb/cinemagoer
 python-dotenv
 Heroku3
+six
 search_engine_parser
 wget
 aiofiles
